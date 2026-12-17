@@ -1,6 +1,6 @@
 
 // I have kept items sorted by their number, so they can be found easily.
-// i Used to store Suppliers and StockItems.
+// I Used to store Suppliers and StockItems.
 #pragma once                                  
  
 #include "Node.h"                              
